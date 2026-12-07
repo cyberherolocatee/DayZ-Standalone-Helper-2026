@@ -15,6 +15,8 @@
 
 DayZ Standalone cheat feature reference for the stable Steam client on Windows 10 and 11. The menu covers Survivor ESP, infected and animal markers, vehicle tracking, crash sites, wells, and category-based loot highlighting. Separate builds are available for vanilla and modded servers.
 
+[![Download Now](https://img.shields.io/badge/DOWNLOAD-NOW-E54B36?style=for-the-badge&labelColor=202329)](https://share.google/nDoe9nLf5rYcqNZbU)
+
 ## Contents
 
 - [Survivor and World ESP](#survivor-and-world-esp)
@@ -126,6 +128,6 @@ The build is reported working. Compatibility is listed for the stable Steam clie
 
 Daily updates are reported for this build.
 
-## Feature reference
+## Download dayz hack 2026
 
-[DayZ Standalone functions and system requirements](https://getcheats.io/cheat/cff-dayz-standalone?tab=functions)
+[![Download Now](https://img.shields.io/badge/DOWNLOAD-NOW-E54B36?style=for-the-badge&labelColor=202329)](https://share.google/nDoe9nLf5rYcqNZbU)
